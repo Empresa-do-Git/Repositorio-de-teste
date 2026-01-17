@@ -1,2 +1,2 @@
-# Reposit-rio-de-teste
+# Repositório-de-teste
 Teste de repositório de organização.
